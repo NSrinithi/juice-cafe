@@ -54,45 +54,45 @@ export default function App() {
       category: 'Drinks & Milkshakes',
       icon: '🥤',
       items: [
-        { name: 'Chocolate Milkshake', img:"/images/chocolate_milkshake.avif" },
-        { name: 'Kitkat Milkshake', img:"/images/kitkat.jpg" },
+        { name: 'Chocolate Milkshake', img:"/images/chocolate_milkshake.webp" },
+        { name: 'Kitkat Milkshake', img:"/images/kitkat.webp" },
       ]
     },
     {
       category: 'Burgers & Snacks',
       icon: '🍔',
       items: [
-        { name: 'Chicken Burger', img:"/images/video.png"},
-        { name: 'Loaded Fries', img:"/images/loaded_fries.jpg" },
+        { name: 'Chicken Burger', img:"/images/video.webp"},
+        { name: 'Loaded Fries', img:"/images/loaded_fries.webp" },
       ]
     },
     {
       category: 'Pizza',
       icon: '🍕',
       items: [
-        { name: 'Cheese Delight', img:"/images/chesse.jpg"},
-        { name: 'Chicken Pizza', img:"/images/chicken_pizza.jpg" },
+        { name: 'Cheese Delight', img:"/images/chesse.webp"},
+        { name: 'Chicken Pizza', img:"/images/chicken_pizza.webp" },
       ]
     },
     {
       category: 'Desserts & Specials',
       icon: '🍰',
       items: [
-        { name: 'Fruit Salad with Ice Cream', img:"/images/salad.png" },
-        { name: 'Cold Coffee', img:"/images/cold_coffee.jpg"},
+        { name: 'Fruit Salad with Ice Cream', img:"/images/salad.webp" },
+        { name: 'Cold Coffee', img:"/images/cold_coffee.webp"},
       ]
     },
   ];
 
   const galleryImages = [
-    { id: 1, title: 'Fire & Flavor', image: '/images/fire.jpg' },
-    { id: 2, title: 'Fresh Fruits', image: '/images/fresh.jpg' },
-    { id: 3, title: 'Beverage Mix', image: '/images/beverage.jpg' },
-    { id: 4, title: 'Neon Vibes', image: '/images/neon.jpg' },
+    { id: 1, title: 'Fire & Flavor', image: '/images/fire.webp' },
+    { id: 2, title: 'Fresh Fruits', image: '/images/fresh.webp' },
+    { id: 3, title: 'Beverage Mix', image: '/images/beverage.webp' },
+    { id: 4, title: 'Neon Vibes', image: '/images/neon.webp' },
   ];
 
   return (
-    <div className="bg-white">
+    <main className="bg-white">
       {/* Navbar */}
       <nav
         id="navbar"
@@ -104,8 +104,7 @@ export default function App() {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center space-x-2">
               <img
-              loading="lazy"
-              src="/images/logo2.png"
+              src="/images/logo3.webp"
               alt="Lambuz Juice Cafe Logo"
               className="w-10 h-10 object-cover rounded-full"/>
               <span className="text-lg sm:text-xl font-bold text-gray-900">Lambuz Juice Cafe</span>
@@ -163,7 +162,7 @@ export default function App() {
       <section
   id="home"
   className="min-h-screen flex items-center relative bg-cover bg-center"
-  style={{ backgroundImage: "url('/images/bg.png')" }}
+  style={{ backgroundImage: "url('/images/bg.webp')" }}
 >
   {/* LEFT WHITE FADE */}
   <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/70 to-transparent"></div>
@@ -231,9 +230,10 @@ export default function App() {
       {/* LEFT IMAGE */}
       <div data-aos="zoom-in" className="relative">
         <img
-          loading="lazy"
-          src="/images/hook3.jpg"
-          alt="Fresh milkshake at Lambuz Juice Cafe"
+          src="/images/hook3.webp"
+          alt="Chocolate Milkshake at Lambuz Juice Cafe Erode"
+          width="800"
+          height="600"
           className="rounded-3xl shadow-2xl w-full h-[450px] object-cover transform rotate-[-2deg]"
         />
 
@@ -489,6 +489,7 @@ export default function App() {
             <div data-aos="zoom-in" className="relative">
               <div className="rounded-3xl overflow-hidden shadow-2xl bg-gray-200 aspect-[4/3] flex items-center justify-center">
                 <iframe
+                title="Lambuz Juice Cafe Location"
                 src="https://www.google.com/maps?q=5,Andavar St,Erode&output=embed"
                 className="w-full h-full border-0"
                 loading="lazy"></iframe>
@@ -616,11 +617,11 @@ export default function App() {
   "
 >
   <img
-    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    src="/images/WhatsApp.webp"
     alt="WhatsApp"
     className="w-8 h-8"
   />
 </a>
-    </div>
+    </main>
   );
 }
